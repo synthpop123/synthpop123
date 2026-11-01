@@ -51,7 +51,7 @@ const lkw123 = {
 | Misc       | ![Linux Badge](https://img.shields.io/badge/Linux-000?logo=linux&logoColor=white&style=flat-square) ![macOS Badge](https://img.shields.io/badge/macOS-000?logo=macos&logoColor=white&style=flat-square) ![GraphQL Badge](https://img.shields.io/badge/GraphQL-000?logo=graphql&logoColor=white&style=flat-square) ![Vim Badge](https://img.shields.io/badge/Vim-000?logo=vim&logoColor=white&style=flat-square) ![Markdown Badge](https://img.shields.io/badge/Markdown-000?logo=markdown&logoColor=white&style=flat-square)                                                                                                        |
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-203%20hrs%208%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-205%20hrs%201%20min-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -59,21 +59,21 @@ const lkw123 = {
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    1 hr 47 mins        ██████░░░░░░░░░░░░░░░░░░░   23.98 % 
-YAML                     1 hr 39 mins        ██████░░░░░░░░░░░░░░░░░░░   22.25 % 
-Markdown                 47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.54 % 
-Astro                    32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
-TypeScript               27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
+YAML                     3 hrs 5 mins        ██████████░░░░░░░░░░░░░░░   41.47 % 
+Other                    1 hr 27 mins        █████░░░░░░░░░░░░░░░░░░░░   19.62 % 
+Markdown                 46 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.37 % 
+Bash                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
+SQL                      24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
 
 🔥 Editors: 
-Claude Code              7 hrs 13 mins       ████████████████████████░   96.99 % 
+Claude Code              7 hrs 8 mins        ████████████████████████░   95.66 % 
 Opencode Cli             9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
+Codex Vscode             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
 Zed                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
-Codex Vscode             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 
 💻 Operating System: 
-Mac                      5 hrs 4 mins        █████████████████░░░░░░░░   68.10 % 
-Linux                    2 hrs 22 mins       ████████░░░░░░░░░░░░░░░░░   31.90 % 
+Mac                      5 hrs 4 mins        █████████████████░░░░░░░░   68.11 % 
+Linux                    2 hrs 22 mins       ████████░░░░░░░░░░░░░░░░░   31.89 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -81,22 +81,22 @@ Linux                    2 hrs 22 mins       ████████░░░�
 ```text
 ⏱ AI Coding Time: 7 hrs 24 mins (99.35%)
 
-✍️ 5,801 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 3,056 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 4,523,454 Input Tokens, 766,591 Output Tokens
+🔤 3,464,275 Input Tokens, 637,293 Output Tokens
 
-💵 $83.99 Estimated AI Cost This Week
+💵 $128.83 Estimated AI Cost This Week
 
-🧠 40 AI Sessions, 88 AI Prompts
+🧠 40 AI Sessions, 89 AI Prompts
 
-Opus                     4,770 lines         █████████████████░░░░░░░░   67.71 % 
-DeepSeek                 1,288 lines         █████░░░░░░░░░░░░░░░░░░░░   18.28 % 
-Gemini                   987 lines           ████░░░░░░░░░░░░░░░░░░░░░   14.01 % 
+Opus                     1,657 lines         ██████████░░░░░░░░░░░░░░░   41.10 % 
+DeepSeek                 1,388 lines         █████████░░░░░░░░░░░░░░░░   34.42 % 
+Gemini                   987 lines           ██████░░░░░░░░░░░░░░░░░░░   24.48 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 449 characters per prompt
+📄 Detailed Prompter — average 616 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
