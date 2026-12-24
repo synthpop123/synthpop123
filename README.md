@@ -47,7 +47,7 @@ const lkw123 = {
 | Misc       | ![Linux Badge](https://img.shields.io/badge/Linux-000?logo=linux&logoColor=white&style=flat-square) ![macOS Badge](https://img.shields.io/badge/macOS-000?logo=macos&logoColor=white&style=flat-square) ![GraphQL Badge](https://img.shields.io/badge/GraphQL-000?logo=graphql&logoColor=white&style=flat-square) ![Vim Badge](https://img.shields.io/badge/Vim-000?logo=vim&logoColor=white&style=flat-square) ![Markdown Badge](https://img.shields.io/badge/Markdown-000?logo=markdown&logoColor=white&style=flat-square)                                                                                                        |
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-205%20hrs%201%20min-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-270%20hrs%2031%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -55,44 +55,42 @@ const lkw123 = {
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-YAML                     3 hrs 5 mins        ██████████░░░░░░░░░░░░░░░   41.47 % 
-Other                    1 hr 27 mins        █████░░░░░░░░░░░░░░░░░░░░   19.62 % 
-Markdown                 46 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.37 % 
-Bash                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
-SQL                      24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
+Other                    3 hrs 48 mins       █████████████░░░░░░░░░░░░   51.02 % 
+YAML                     1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
+JavaScript               55 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
+Astro                    31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
+Markdown                 26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.94 % 
 
 🔥 Editors: 
-Claude Code              7 hrs 8 mins        ████████████████████████░   95.66 % 
-Opencode Cli             9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
-Codex Vscode             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
-Zed                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
+Claude Code              4 hrs 29 mins       ███████████████░░░░░░░░░░   60.20 % 
+Antigravity Desktop      2 hrs 22 mins       ████████░░░░░░░░░░░░░░░░░   31.75 % 
+Codex Vscode             36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
 
 💻 Operating System: 
-Mac                      5 hrs 4 mins        █████████████████░░░░░░░░   68.11 % 
-Linux                    2 hrs 22 mins       ████████░░░░░░░░░░░░░░░░░   31.89 % 
+Mac                      6 hrs 9 mins        █████████████████████░░░░   82.53 % 
+Linux                    1 hr 18 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.47 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 24 mins (99.35%)
+⏱ AI Coding Time: 7 hrs 27 mins (100.0%)
 
-✍️ 3,056 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,346 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 3,464,275 Input Tokens, 637,293 Output Tokens
+🔤 2,616,790 Input Tokens, 467,517 Output Tokens
 
-💵 $128.83 Estimated AI Cost This Week
+💵 $37.38 Estimated AI Cost This Week
 
-🧠 40 AI Sessions, 89 AI Prompts
+🧠 37 AI Sessions, 89 AI Prompts
 
-Opus                     1,657 lines         ██████████░░░░░░░░░░░░░░░   41.10 % 
-DeepSeek                 1,388 lines         █████████░░░░░░░░░░░░░░░░   34.42 % 
-Gemini                   987 lines           ██████░░░░░░░░░░░░░░░░░░░   24.48 % 
+Opus                     2,896 lines         █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 616 characters per prompt
+📄 Detailed Prompter — average 535 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
