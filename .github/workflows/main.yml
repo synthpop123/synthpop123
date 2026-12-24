@@ -31,3 +31,4 @@ jobs:
           SHOW_LANGUAGE_PER_REPO: "False"
           SHOW_LOC_CHART: "False"
           SHOW_UPDATED_DATE: "False"
+          BADGE_STYLE: "flat-square"

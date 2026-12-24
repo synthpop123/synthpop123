@@ -26,7 +26,6 @@ const lkw123 = {
     motto: "Be creative & keep learning.",
     mbti: "INTP (introverted, intuitive, thinking and perceiving)",
     homepageURL: "https://lkwplus.com",
-    statuspageURL: "https://status.lkwplus.com",
     contactInfo: {
         email: "mailto:hi@lkwplus.com",
         telegram: "https://t.me/lkw123",
@@ -47,7 +46,7 @@ const lkw123 = {
 | Misc       | ![Linux Badge](https://img.shields.io/badge/Linux-000?logo=linux&logoColor=white&style=flat-square) ![macOS Badge](https://img.shields.io/badge/macOS-000?logo=macos&logoColor=white&style=flat-square) ![GraphQL Badge](https://img.shields.io/badge/GraphQL-000?logo=graphql&logoColor=white&style=flat-square) ![Vim Badge](https://img.shields.io/badge/Vim-000?logo=vim&logoColor=white&style=flat-square) ![Markdown Badge](https://img.shields.io/badge/Markdown-000?logo=markdown&logoColor=white&style=flat-square)                                                                                                        |
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-270%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-270%20hrs%2031%20mins-blue?style=flat-square)
 
 📊 **This Week I Spent My Time On** 
 
