@@ -46,7 +46,7 @@ const lkw123 = {
 | Misc       | ![Linux Badge](https://img.shields.io/badge/Linux-000?logo=linux&logoColor=white&style=flat-square) ![macOS Badge](https://img.shields.io/badge/macOS-000?logo=macos&logoColor=white&style=flat-square) ![GraphQL Badge](https://img.shields.io/badge/GraphQL-000?logo=graphql&logoColor=white&style=flat-square) ![Vim Badge](https://img.shields.io/badge/Vim-000?logo=vim&logoColor=white&style=flat-square) ![Markdown Badge](https://img.shields.io/badge/Markdown-000?logo=markdown&logoColor=white&style=flat-square)                                                                                                        |
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-274%20hrs%2013%20mins-blue?style=flat-square)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-274%20hrs%2045%20mins-blue?style=flat-square)
 
 📊 **This Week I Spent My Time On** 
 
@@ -54,47 +54,47 @@ const lkw123 = {
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    4 hrs 54 mins       ██████████████░░░░░░░░░░░   56.04 % 
-JavaScript               1 hr 3 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
-YAML                     47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.13 % 
-Astro                    40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
-TypeScript               24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
+Other                    4 hrs 18 mins       ██████████████░░░░░░░░░░░   55.34 % 
+YAML                     48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.49 % 
+Markdown                 42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.03 % 
+Astro                    40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.71 % 
+TypeScript               31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.83 % 
 
 🔥 Editors: 
-Claude Code              6 hrs 6 mins        █████████████████░░░░░░░░   69.72 % 
-Antigravity Desktop      1 hr 38 mins        █████░░░░░░░░░░░░░░░░░░░░   18.75 % 
-Codex Vscode             44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
-Codex CLI                13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
-Antigravity CLI          2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
+Claude Code              6 hrs 16 mins       ████████████████████░░░░░   80.67 % 
+Antigravity CLI          49 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
+Codex Vscode             25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
+Codex CLI                13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
+Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
 
 💻 Operating System: 
-Mac                      5 hrs 56 mins       █████████████████░░░░░░░░   67.80 % 
-Linux                    2 hrs 49 mins       ████████░░░░░░░░░░░░░░░░░   32.20 % 
+Linux                    4 hrs 10 mins       █████████████░░░░░░░░░░░░   53.79 % 
+Mac                      3 hrs 35 mins       ████████████░░░░░░░░░░░░░   46.21 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 45 mins (100.0%)
+⏱ AI Coding Time: 7 hrs 46 mins (100.0%)
 
-✍️ 2,888 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 3,600 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 4,296,703 Input Tokens, 722,093 Output Tokens
+🔤 4,110,230 Input Tokens, 893,455 Output Tokens
 
-💵 $54.63 Estimated AI Cost This Week
+💵 $70.17 Estimated AI Cost This Week
 
-🧠 46 AI Sessions, 113 AI Prompts
+🧠 35 AI Sessions, 109 AI Prompts
 
-Opus                     3,456 lines         █████████████████████████   100.00 % 
+Opus                     4,207 lines         █████████████████████████   100.00 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 841 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📄 Detailed Prompter — average 862 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
